@@ -1,39 +1,17 @@
-Hey there!
+### Hi, I'm Prakash 👋
 
-I'm a production AI engineer specializing in AI agents and automation systems 
-that actually work in real business environments.
+I'm an AI solutions architect and lead AI engineer at [Pinnasys](https://pinnasys.com), based in Jaipur. I've been building software for over ten years, and these days I mostly build AI agents that do real work inside companies, with a person approving the steps that could cost money.
 
-I build systems that integrate LLMs, automate workflows, and solve real problems. 
-Not demos or proof-of-concepts. Production-grade systems with proper testing, 
-monitoring, and deployment.
+I've built AI agents running across 35+ manufacturing sites, guest messaging for 100+ hotels and voice AI for 120+ businesses. My work covers [AI agents](https://pinnasys.com/services/agentic-ai-services), [workflow automation](https://pinnasys.com/services/ai-automation-services), [RAG and enterprise search](https://pinnasys.com/services/ai-enterprise-search) and [chat and voice assistants](https://pinnasys.com/services/conversational-ai-solutions). I take on projects directly as an independent engineer, and lead larger builds with the Pinnasys team, a [Claude implementation partner](https://pinnasys.com/partners/claude-implementation-partner). Client stories are in the [case studies](https://pinnasys.com/case-studies).
 
-WHAT I BUILD:
-- AI Agents & Multi-Agent Systems (LangChain, AutoGen)
-- RAG Systems (Vector DBs, Semantic Search, Document Processing)
-- LLM Integration (OpenAI, Anthropic Claude, Open-source models)
-- Computer Vision (Object Detection, Image Classification, Video Processing)
-- ML Model Deployment (TensorFlow, PyTorch, MLOps pipelines)
-- Intelligent Automation (RPA + AI, Workflow Orchestration)
+**What I'm focused on:** helping businesses unlock their potential with AI, data, workflow automation and decision intelligence, integrated into the systems they already use.
 
-TECH STACK:
-- AI/ML: Python, TensorFlow, PyTorch, LangChain, HuggingFace
-- LLMs: OpenAI API, Anthropic Claude, RAG, Fine-tuning, Prompt Engineering
-- Data: PostgreSQL, Vector Databases (Pinecone, Weaviate), MongoDB
-- Backend: FastAPI, Node.js, Express
-- Infrastructure: AWS (Lambda, EC2, S3), Docker, Kubernetes
-- DevOps: CI/CD, GitHub Actions, MLOps
+**Recent writing on AI**
 
-I'M A GOOD FIT IF YOU'RE:
-- A company needing AI integration into existing products
-- A startup building AI-powered features from scratch
-- A team looking for someone who can deploy and maintain AI systems in production
+- [Agentic AI Design Patterns: A Framework for Reliable, Auditable Agents](https://pinnasys.com/blog/agentic-ai-design-patterns)
+- [Multi-Agent Systems: How to Orchestrate AI Agents for Complex Work](https://pinnasys.com/blog/multi-agent-systems-orchestration)
+- [AI Use Case Prioritization Framework: Impact vs Effort Scoring](https://pinnasys.com/blog/ai-use-case-prioritization-framework)
+- [Agentic Automation: How AI Agents Run End-to-End Business Processes](https://pinnasys.com/blog/agentic-automation-end-to-end-business-processes)
+- [Pinecone vs Weaviate vs pgvector: Vector Database Comparison for AI Apps](https://pinnasys.com/blog/pinecone-vs-weaviate-vs-pgvector)
 
-I focus on systems that are reliable, maintainable, and built for the long term.
-Not vendor lock-in. Not black boxes. Clean code, proper documentation, 
-end-to-end ownership.
-
-Currently working on: [Your current AI project]
-Past work: 23+ production AI systems across fintech, healthtech, travel, 
-B2B sales, and more.
-
-Let's build something that works.
+More at [pinnasys.com/blog](https://pinnasys.com/blog). Working on something similar? [Get in touch](https://pinnasys.com/contact-us).
